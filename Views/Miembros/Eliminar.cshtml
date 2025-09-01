@@ -1,0 +1,19 @@
+﻿@model Gestion_clubs.Models.Entidades.MiembrosModel
+@{
+    ViewData["Title"] = "Eliminar Miembro";
+}
+
+<h1>Eliminar Miembro</h1>
+
+<div>
+    <p><strong>Nombre:</strong> @Model.Nombre</p>
+    <p><strong>Apellido:</strong> @Model.Apellido</p>
+    <p><strong>Email:</strong> @Model.Email</p>
+    <p><strong>Telefono:</strong> @Model.Telefono</p>
+</div>
+
+<form asp-action="Eliminar" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

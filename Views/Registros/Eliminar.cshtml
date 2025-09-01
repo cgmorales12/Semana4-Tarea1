@@ -1,0 +1,19 @@
+﻿@model dynamic
+@{
+    ViewData["Title"] = "Eliminar Registro";
+}
+
+<h2>Eliminar Registro</h2>
+
+<div>
+    <p><strong>Miembro:</strong> @Model.MiembroNombre</p>
+    <p><strong>Club:</strong> @Model.ClubNombre</p>
+    <p><strong>Entrenador:</strong> @Model.EntrenadorNombre</p> <!-- NUEVO -->
+    <p><strong>Fecha:</strong> @Model.Fecha.ToString("dd/MM/yyyy")</p>
+</div>
+
+<form asp-action="Eliminar" method="post">
+    <input type="hidden" name="id" value="@Model.Id" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
